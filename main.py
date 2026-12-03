@@ -7,6 +7,7 @@ Python 3 stdlib only; no network access; reads nothing outside the repo.
 
 import os
 
+# The entry below is the full recipe text written verbatim to entry.txt.
 ENTRY = (
     "SMOKY KECAP FRIED RICE \u2014 serves 2. Start with 3 cups cold day-old rice.\n"
     "SAUCE: 2 tbsp kecap manis, 1 tbsp soy sauce, 1 tsp fish sauce, 1 tsp sambal oelek, 1/2 tsp sugar. Mix.\n"
